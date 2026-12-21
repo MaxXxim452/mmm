@@ -1,0 +1,9 @@
+{
+  "name": "haus-the-last-star",
+  "version": "0.1.0",
+  "description": "HAUS.VFX workflow for producing THE LAST STAR with MiniMax H3, reference frames, FFmpeg and Remotion.",
+  "author": "HAUS.VFX",
+  "skills": [
+    "skills/the-last-star"
+  ]
+}
